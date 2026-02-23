@@ -1,0 +1,6 @@
+@SeatingPlanHell.Api_HostAddress = http://localhost:5162
+
+GET {{SeatingPlanHell.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
